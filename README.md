@@ -1,7 +1,9 @@
-# 🌱 TouchGrass AI 
+# 🌱 TouchGrass AI
 
-
-deployed link( https://touchgrass-mmewgdojhn6dqggh52qkfs.streamlit.app/ )
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit_App-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://touchgrass-mmewgdojhn6dqggh52qkfs.streamlit.app/)
+![Status](https://img.shields.io/badge/Deployment-Deployed-00B894?style=flat-square)
+![Hacktoberfest](https://img.shields.io/badge/Hacktoberfest_2026-Challenge-5A45FF?style=flat-square)
+![Ollama](https://img.shields.io/badge/Local_AI-Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
 > An AI recommendation engine whose goal is to get you away from the screen.
 
